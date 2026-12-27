@@ -13,7 +13,8 @@ My independent projects extend that work into developer tools, applied AI, hardw
 | Project | Engineering focus | Explore |
 | --- | --- | --- |
 | **CoopNavigationSDS** | Modular speech-dialogue evaluation with reproducible experiments and task-grounded metrics | [Source & research guide](https://github.com/generalgroovy/sds) · [Case study](https://generalgroovy.web.app/projects/speech-evaluation/) |
-| **MIDILIN / MIDIWIN** | Configurable controller input, desktop automation and diagnostics for Linux/Sway and Windows | [Linux source](https://github.com/generalgroovy/midilin) · [Windows source](https://github.com/generalgroovy/midiwin) · [Overview](https://generalgroovy.web.app/apps/midilin-midiwin/) |
+| **HealthMonitor** | Combining overlapping watch and phone data while preserving missing readings and measured zeros | [Case study](https://generalgroovy.web.app/apps/healthmonitor/) |
+| **MIDILIN / MIDIWIN** | Configurable controller input, desktop automation and diagnostics for Linux/Sway and Windows | [Linux source](https://github.com/generalgroovy/midilin) · [Windows source](https://github.com/generalgroovy/midiwin) · [Overview](https://generalgroovy.web.app/projects/midi-control/) |
 | **ToneDef** | Interactive guitar and bass theory, constrained pattern generation and expressive browser audio | [Live app](https://generalgroovy.github.io/tonedef/) · [Source](https://github.com/generalgroovy/tonedef) |
 | **8-Bit Loop Generator** | Seeded chiptune patterns, clip sequencing, recoverable project state and WAV export | [Live app](https://generalgroovy.github.io/8bit_song_generator/) · [Source](https://github.com/generalgroovy/8bit_song_generator) |
 | **Platform Fighter** | Deterministic combat simulation, CPU opponents and browser input/rendering | [Play](https://generalgroovy.github.io/smash/) · [Source](https://github.com/generalgroovy/smash) |
