@@ -3,7 +3,7 @@
 **Software engineer · Java 17, SQL and Python**  
 Berlin · German and English C2 · Open to permanent roles and freelance projects in Berlin or remotely from Germany
 
-I work on software that several people use to change the same records. At WeltWeitBau, I added audit logging to a Java application so developers and administrators could trace conflicting edits. Following the sequence of changes through SQL records helped us find and fix errors in the business logic.
+At WeltWeitBau, I added audit logging to a multi-user Java application so developers and administrators could trace conflicting edits. Following the sequence of changes through SQL records helped us find and fix errors in the business logic.
 
 I also build Python tools for testing, automation and AI evaluation. I’m particularly interested in software for healthcare, energy and public services.
 
@@ -20,7 +20,7 @@ I also build Python tools for testing, automation and AI evaluation. I’m parti
 
 ## Experience
 
-- **Enterprise software at WeltWeitBau** · Part-time alongside my studies. Java 17, SQL, document versioning, permissions, import and export validation, Swing, JavaFX, Git and Jenkins CI.
+- **Enterprise software at WeltWeitBau** · July 2020 – December 2026 · Part-time alongside my studies. Java 17, SQL, document versioning, permissions, import and export validation, Swing, JavaFX, Git and Jenkins CI.
 - **Computer Science B.Sc. at TU Berlin** · Led the database group for a student platform for research papers. Built persistent storage with Spring Boot, Spring Data JPA and Hibernate. My thesis covered automated evaluation of speech dialogue systems.
 - **Live events at The Reed, Berlin** · Used Python and TouchDesigner to turn live audio into real-time visuals.
 
