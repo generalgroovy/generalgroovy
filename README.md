@@ -3,9 +3,15 @@
 **Software engineer · Java 17, SQL and Python**  
 Berlin · German and English C2 · Open to permanent roles and freelance projects in Berlin or remotely from Germany
 
-At WeltWeitBau, I added audit logging to a multi-user Java application so developers and administrators could trace conflicting edits. Following the sequence of changes through SQL records helped us find and fix errors in the business logic.
+I help teams trace faults in Java and SQL systems, automate manual checks with Python and turn spreadsheets into web apps. At WeltWeitBau, I added audit logging that helped developers and administrators trace conflicting edits and isolate faults in business rules.
 
-I also build Python tools for testing, automation and AI evaluation. I’m particularly interested in software for healthcare, energy and public services.
+**Working on something similar?** [Describe your project](https://generalgroovy.web.app/freelance/#brief) in English or German. You can also try these short exercises before getting in touch.
+
+- [Check a failed data import](https://generalgroovy.web.app/freelance/java-sql/#check) · Find the first place to look for missing rows, partial writes or permission differences.
+- [Estimate time spent on a manual task](https://generalgroovy.web.app/freelance/python-automation/#check) · Measure the work involved before deciding what to automate.
+- [Scope a web app prototype](https://generalgroovy.web.app/freelance/custom-web-apps/#check) · Pick a workflow and define a test for the first version.
+
+I also build tools for AI evaluation and have a particular interest in healthcare, energy and public services.
 
 [Portfolio](https://generalgroovy.web.app/) · [LinkedIn](https://www.linkedin.com/in/michail-sendetskiy-63687a38/) · [Request my CV](mailto:sendetskiy.m@googlemail.com)
 
